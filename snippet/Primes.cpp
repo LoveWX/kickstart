@@ -1,5 +1,5 @@
 //筛法求[0,MAXV]中的质数
-const int MAXV=100000;
+const size_t MAXV=100'000U;
 vector<bool> isPrime(MAXV+1U,true);
 vector<int> vprime;
 int init=[]{
